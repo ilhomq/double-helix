@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080a09" />
+  <meta name="description" content="An interactive 3D double helix with glowing magnetic particles." />
+  <title>Double Helix — Magnetic Field</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Double Helix home">
+        <span class="brand-mark"><i></i><i></i><i></i></span>
+        <span>FORM<span class="brand-light"> / FIELD</span></span>
+      </a>
+      <div class="top-tag"><span class="live-dot"></span> INTERACTIVE 3D STUDY</div>
+    </header>
+
+    <section class="hero">
+      <div class="intro">
+        <p class="eyebrow">STRUCTURE 001 <span>•</span> MOLECULAR MOTION</p>
+        <h1>DOUBLE<br><span>HELIX</span></h1>
+        <p class="lede">A study in symmetry, energy and magnetic motion. Explore the structure in three dimensions.</p>
+        <div class="palette">
+          <div><span class="swatch black"></span><b>60%</b><small>MIDNIGHT BLACK</small></div>
+          <div><span class="swatch white"></span><b>30%</b><small>PURE WHITE</small></div>
+          <div><span class="swatch lime"></span><b>10%</b><small>LIME GREEN</small></div>
+        </div>
+      </div>
+
+      <div class="viewer-wrap">
+        <div class="viewer-head"><span>LIVE MODEL VIEWPORT</span><span id="load-state">INITIALIZING</span></div>
+        <div id="viewer" aria-label="Interactive 3D double helix model">
+          <div class="loading"><span class="loader"></span><span>LOADING MODEL</span></div>
+        </div>
+        <div class="viewer-foot">
+          <span>DRAG TO ROTATE</span><span>SCROLL TO ZOOM</span><span>PINCH TO ZOOM</span>
+        </div>
+        <div class="viewer-actions">
+          <button id="reset-btn" type="button">RESET VIEW <span>↺</span></button>
+          <button id="spin-btn" type="button" aria-pressed="true">AUTO ROTATE <span class="toggle on"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="details">
+      <div><p class="eyebrow">THE COMPOSITION</p><h2>Precision meets<br>particle energy.</h2></div>
+      <p>Two intertwined strands form the core structure, surrounded by a field of luminous particles. The restrained monochrome palette is energized by a precise lime accent.</p>
+      <div class="specs">
+        <div><small>MODEL FORMAT</small><strong>GLB / GLTF</strong></div>
+        <div><small>COLOR SYSTEM</small><strong>60 / 30 / 10</strong></div>
+        <div><small>EXPERIENCE</small><strong>REAL-TIME 3D</strong></div>
+      </div>
+    </section>
+    <footer><span>FORM / FIELD</span><span>DESIGNED TO BE EXPLORED</span><span>© 2026</span></footer>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
